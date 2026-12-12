@@ -98,7 +98,14 @@ sc.exe delete "dsstats.worker"
 
 # ChangeLog
 
-<details open="open"><summary>v3.0.10</summary>
+<details open="open"><summary>v3.2.0</summary>
+
+>- Include the game's random seed in newly decoded replays when available
+>- Fill in a missing seed when the same replay is uploaded again, without changing its replay hash
+
+</details>
+
+<details><summary>v3.0.10</summary>
 
 >- Fix automatic update packaging so Windows Installer performs a proper version upgrade
 >- Suspend replay and database processing while the updater replaces the service, preventing transient SQLite connection errors
