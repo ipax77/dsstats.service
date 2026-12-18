@@ -98,7 +98,14 @@ sc.exe delete "dsstats.worker"
 
 # ChangeLog
 
-<details open="open"><summary>v3.2.0</summary>
+<details open="open"><summary>v3.3.0</summary>
+
+>- Newly decoded replays include the recording length when available. This helps the server estimate when the game started and identify duplicate recordings.
+>- You can now copy or share a link to eligible uploaded games from the replay details on [dsstats.pax77.org](https://dsstats.pax77.org). Existing replay links still work.
+
+</details>
+
+<details><summary>v3.2.0</summary>
 
 >- Include the game's random seed in newly decoded replays when available
 >- Fill in a missing seed when the same replay is uploaded again, without changing its replay hash
