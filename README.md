@@ -98,7 +98,16 @@ sc.exe delete "dsstats.worker"
 
 # ChangeLog
 
-<details open="open"><summary>v3.3.0</summary>
+<details open="open"><summary>v3.4.0</summary>
+
+>- The service now finds StarCraft II profiles without shortcuts, including profiles in OneDrive Documents. For other locations, add your StarCraft II folders to `Sc2Directories` in `workerconfig.json`.
+>- The service retries pending uploads even when a scan finds no new replays. It skips ignored profiles and replay files when processing the queue.
+>- Machine-wide settings take priority over older profile settings. If the service can't read `workerconfig.json`, it pauses processing and preserves the file. Existing configurations without `UploadCredential` keep uploads disabled.
+>- Newly decoded **Brawl Commanders** replays include match modifiers and each player's Aura picks when available.
+
+</details>
+
+<details><summary>v3.3.0</summary>
 
 >- Newly decoded replays include the recording length when available. This helps the server estimate when the game started and identify duplicate recordings.
 >- You can now copy or share a link to eligible uploaded games from the replay details on [dsstats.pax77.org](https://dsstats.pax77.org). Existing replay links still work.
